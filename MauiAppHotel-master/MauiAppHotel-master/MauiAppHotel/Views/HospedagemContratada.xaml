@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.HospedagemContratada"
+             Title="Serviços Adicionais"
+             BackgroundColor="#F7F7F7">
+    <ScrollView>
+        <VerticalStackLayout Spacing="25" Padding="20">
+
+            <Label Text="Serviços Adicionais"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   TextColor="#3F51B5" HorizontalOptions="Center"
+                   Margin="0, 10, 0, 0" />
+
+            <Frame CornerRadius="10" BackgroundColor="White" Padding="20" HasShadow="True" BorderColor="#E0E0E0">
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="🚗 Aluguel de Carro" FontSize="20"
+                           FontAttributes="Bold"
+                           TextColor="#3F51B5" />
+
+                    <StackLayout Spacing="10">
+                        <RadioButton Content="Básico" GroupName="Carro" TextColor="#424242" FontSize="16" />
+                        <RadioButton Content="Completo" GroupName="Carro" TextColor="#424242" FontSize="16" />
+                        <RadioButton Content="Van" GroupName="Carro" TextColor="#424242" FontSize="16" />
+                    </StackLayout>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame CornerRadius="10" BackgroundColor="White" Padding="20" HasShadow="True" BorderColor="#E0E0E0">
+                <VerticalStackLayout Spacing="15">
+                    <Label Text="🗺️ Guia Turístico" FontSize="20"
+                           FontAttributes="Bold"
+                           TextColor="#3F51B5" />
+
+                    <StackLayout Spacing="10">
+                        <RadioButton Content="Português" GroupName="Guia" TextColor="#424242" FontSize="16" />
+                        <RadioButton Content="Inglês" GroupName="Guia" TextColor="#424242" FontSize="16" />
+                        <RadioButton Content="Espanhol" GroupName="Guia" TextColor="#424242" FontSize="16" />
+                    </StackLayout>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button Text="Finalizar Contratação"
+                    BackgroundColor="#3F51B5"
+                    TextColor="White"
+                    CornerRadius="8"
+                    HeightRequest="55"
+                    FontSize="18"
+                    FontAttributes="Bold"
+                    Clicked="OnFinalizarContratacaoClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.PagamentoFinalizado"
+             Title="Pagamento Finalizado"
+             BackgroundColor="#F7F7F7">
+
+    <Grid RowDefinitions="*, Auto" Padding="20" RowSpacing="20">
+
+        <ScrollView Grid.Row="0">
+            <VerticalStackLayout Spacing="25" VerticalOptions="Center">
+
+                <Label Text="Finalização da Contratação"
+                       FontSize="28"
+                       FontAttributes="Bold"
+                       TextColor="#3F51B5"
+                       HorizontalOptions="Center"
+                       Margin="0, 20, 0, 10" />
+
+                <Label x:Name="lbl_total_final"
+                       Text="Valor a Pagar: R$ 0,00"
+                       FontSize="22"
+                       FontAttributes="Bold"
+                       TextColor="#4CAF50"
+                       HorizontalOptions="Center"
+                       Margin="0, 0, 0, 10" />
+
+                <Label Text="Selecione o Tipo de Pagamento"
+                       FontSize="20"
+                       TextColor="#424242"
+                       HorizontalOptions="Center"
+                       Margin="0, 10, 0, 10" />
+
+                <Frame CornerRadius="10" BackgroundColor="White" Padding="20" HasShadow="True" BorderColor="#E0E0E0">
+                    <VerticalStackLayout Spacing="15">
+
+                        <Label Text="Método de Pagamento"
+                               FontSize="18"
+                               FontAttributes="Bold" TextColor="#3F51B5" />
+
+                        <StackLayout Spacing="10">
+                            <RadioButton Content="💳 Cartão de Crédito (em até 6x)" GroupName="Pagamento" TextColor="#424242" FontSize="16" />
+                            <RadioButton Content="pix Pix (Pagamento Imediato)" GroupName="Pagamento" TextColor="#424242" FontSize="16" />
+                            <RadioButton Content="boleto Boleto Bancário (Compensação em 2 dias)" GroupName="Pagamento" TextColor="#424242" FontSize="16" />
+                        </StackLayout>
+
+                    </VerticalStackLayout>
+                </Frame>
+
+                <VerticalStackLayout Spacing="5" Margin="0, 10, 0, 0">
+                    <CheckBox IsChecked="False" HorizontalOptions="Center" Color="#3F51B5" />
+                    <Label Text="Eu concordo com os Termos de Serviço e Políticas de Cancelamento."
+                           FontSize="14"
+                           TextColor="#616161"
+                           HorizontalTextAlignment="Center" />
+                </VerticalStackLayout>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <Button Grid.Row="1"
+                Text="Confirmar Pagamento"
+                BackgroundColor="#00C853"
+                TextColor="White"
+                CornerRadius="8"
+                HeightRequest="55"
+                FontSize="18"
+                FontAttributes="Bold"
+                Margin="0, 10, 0, 0"
+                Clicked="OnConfirmarPagamentoClicked"/>
+    </Grid>
+</ContentPage>
